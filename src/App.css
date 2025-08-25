@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.bg-button {
+    background-color: #347355;
+    color: white;
+    border: none;
+}
+
+.bg-button:hover {
+    background-color: #2a5d46;
+}
+
+.bg-button2 {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+}
+
+.bg-button2:hover {
+    background-color: #5a6268;
+}
+
+.poppins-text {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #593F71;
+}
+
+/* Estilo dos botões de opção - ATUALIZADO */
+.btn-outline-purple {
+    color: #71637E;
+    border: 1px solid #71637E; 
+    background-color: transparent;
+    transition: all 0.3s ease; 
+}
+
+.btn-outline-purple:hover {
+    background-color: #71637E;
+    color: white;
+    border-color: #71637E;
+}
+
+.btn-outline-purple.active {
+    background-color: #71637E;
+    color: white;
+    border-color: #71637E;
+}
+
+.btn-purple {
+    background-color: #71637E;
+    color: white;
+    border-color: #71637E;
+}
+
+.btn-purple:hover {
+    background-color: #5d4e6a;
+    border-color: #5d4e6a;
+}
+
+.title {
+    font-family: "Poppins", sans-serif;
+}
+
+.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+.invalid-feedback {
+    display: block;
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+.form-control:focus {
+    border-color: #71637E;
+    box-shadow: 0 0 0 0.2rem rgba(113, 99, 126, 0.25);
+}
+
+.card-body {
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+body {
+    background-color: #f8f9fa;
+    padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1.5rem !important;
+    }
+    
+    .d-flex.gap-2 {
+        flex-wrap: wrap;
+    }
+    
+    .btn-type {
+        flex: 1 0 auto;
+        margin-bottom: 0.5rem;
+    }
+}
